@@ -1,21 +1,21 @@
-# YONO SBI Frontend Clone
+# YONO SBI Clone: Banking Landing Page
 
-## About
-A responsive frontend clone of the YONO SBI banking interface created as a web development practice project.
-
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
+A student project (B.Sc. IT) practising frontend development, inspired by the YONO SBI banking interface.
+Demo only. Not affiliated with the State Bank of India or any bank.
 
 ## Features
-- Responsive user interface
-- Navigation menu
-- Banking service sections
-- Interactive frontend elements
+- Navigation bar and hero section
+- Feature cards for banking, shopping, loans and investments
+- Button interaction using JavaScript
+- Layout that adapts to small screens
 
-## Purpose
-This project was created to improve my frontend development skills and understand modern UI design concepts.
+## Screenshots
+![Home page](screenshots/home.png)
+![Mobile view](screenshots/mobile.png)
 
-## Disclaimer
-This project is created only for educational purposes and is not affiliated with SBI.
+## Built with
+HTML, CSS, JavaScript
+
+## How to run
+Download the repository and open `index.html` in a browser.
+
